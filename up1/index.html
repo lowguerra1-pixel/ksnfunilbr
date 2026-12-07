@@ -7,33 +7,27 @@
 <title>Oferta exclusiva — Masterclass do Nervo Vago</title>
 <style>
   :root{
-    --ink:#20302b; --muted:#5c6b63; --cream:#f6f3ec; --card:#ffffff;
+    --ink:#20302b; --muted:#5c6b63; --cream:#f6f3ec;
     --green:#2f6f57; --green-d:#245743; --gold:#b8893b; --line:#e3ded3; --alert:#b4452f;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:680px;margin:0 auto;padding:0 18px 60px}
   .bar{background:var(--alert);color:#fff;text-align:center;font-weight:700;font-size:14px;letter-spacing:.3px;padding:10px 14px}
-  .hook{text-align:center;padding:30px 6px 18px}
-  .hook h1{font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.5px}
-  .hook h1 .hl{color:var(--gold)}
+  .wrap{max-width:400px;margin:0 auto;padding:26px 18px 60px}
   .note{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
-  .pitch{max-width:400px;margin:22px auto 0}
+  .pitch{margin:22px auto 0}
   .cta{display:block;width:100%;text-align:center;background:var(--green);color:#fff;font-size:20px;font-weight:800;padding:20px 18px;border-radius:14px;text-decoration:none;box-shadow:0 8px 22px rgba(47,111,87,.28)}
   .cta:hover{background:var(--green-d)}
   .decline{display:block;text-align:center;color:var(--muted);font-size:14px;text-decoration:underline;margin:18px 0 0}
-  @media(max-width:520px){.hook h1{font-size:25px}}
 </style>
 </head>
 <body>
   <div class="bar">⚠️ ESTA PÁGINA ABRE UMA VEZ SÓ — NÃO FECHE</div>
   <div class="wrap">
 
-    <div class="hook">
-      <h1>VOCÊ PODE TER O <span class="hl">BARALHO IMPRESSO</span> AINDA ESSA SEMANA 📦</h1>
-    </div>
+    <!-- A headline fica no VTurb (Headlines), pra entrar no teste A/B. Nao chumbar <h1> aqui. -->
 
-    <!-- ======= VSL UPSELL — o botão de compra e o de recusa são liberados no pitch pelo próprio VTurb ======= -->
+    <!-- ======= VSL UPSELL ======= -->
     <vturb-smartplayer id="vid-6b13021c1df7ae7c69d4babe" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
     <script type="text/javascript">
       var s=document.createElement("script");
