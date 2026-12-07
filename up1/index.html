@@ -14,15 +14,10 @@
   body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
   .wrap{max-width:680px;margin:0 auto;padding:0 18px 60px}
   .bar{background:var(--alert);color:#fff;text-align:center;font-weight:700;font-size:14px;letter-spacing:.3px;padding:10px 14px}
-  .hook{text-align:center;padding:30px 6px 14px}
+  .hook{text-align:center;padding:30px 6px 18px}
   .hook h1{font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.5px}
   .hook h1 .hl{color:var(--gold)}
-  .vsl{margin:20px auto 6px;max-width:640px}
-  .vsl .frame{position:relative;width:100%;aspect-ratio:16/9;background:#10201b;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
-  .vsl .frame .ph{color:#cfe0d6;text-align:center;font-size:14px;padding:20px}
-  .vsl .frame .play{width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
-  .vsl .frame .play:after{content:"";border-left:22px solid #fff;border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:6px}
-  .note{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+  .note{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
   @media(max-width:520px){.hook h1{font-size:25px}}
 </style>
 </head>
@@ -34,14 +29,14 @@
       <h1>VOCÊ PODE TER O <span class="hl">BARALHO IMPRESSO</span> AINDA ESSA SEMANA 📦</h1>
     </div>
 
-    <!-- ======= VSL UPSELL ======= -->
-    <div class="vsl">
-      <div class="frame" id="vsl-upsell">
-        <!-- COLE AQUI O EMBED DO PLAYER (VTurb) DO UPSELL. O botão de compra e o de recusa são liberados no pitch pelo próprio VTurb. -->
-        <div class="ph"><div class="play"></div>VSL do Upsell<br>(cole o embed do player aqui)</div>
-      </div>
-      <p class="note">▶ Aumente o som. O vídeo começa automaticamente.</p>
-    </div>
+    <!-- ======= VSL UPSELL — o botão de compra e o de recusa são liberados no pitch pelo próprio VTurb ======= -->
+    <vturb-smartplayer id="vid-6b13021c1df7ae7c69d4babe" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
+    <script type="text/javascript">
+      var s=document.createElement("script");
+      s.src="https://scripts.converteai.net/39bacfbb-fef1-4b83-a079-e348cc953582/players/6b13021c1df7ae7c69d4babe/v4/player.js", s.async=!0,document.head.appendChild(s);
+    </script>
+
+    <p class="note">▶ Aumente o som. O vídeo começa automaticamente.</p>
 
   </div>
 </body>
